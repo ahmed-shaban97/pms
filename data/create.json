@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Air Pods",
+        "price": "50",
+        "image": "assets\/images\/products-1057.png"
+    },
+    {
+        "id": 2,
+        "name": "iphone 15",
+        "price": "290",
+        "image": "assets\/images\/products-7302.png"
+    },
+    {
+        "id": 3,
+        "name": "laptop",
+        "price": "500",
+        "image": "assets\/images\/products-6708.png"
+    },
+    {
+        "id": 4,
+        "name": "Air Pods 2",
+        "price": "80",
+        "image": "assets\/images\/products-4061.png"
+    },
+    {
+        "id": 5,
+        "name": "iphone 11",
+        "price": "230",
+        "image": "assets\/images\/products-2952.png"
+    },
+    {
+        "id": 6,
+        "name": "iphone 12",
+        "price": "260",
+        "image": "assets\/images\/products-3249.png"
+    }
+]

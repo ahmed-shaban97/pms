@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Reyad",
+        "email": "reyad123@gmail.com",
+        "password": "$2y$10$PM3P2StslF9QwDBI6m9RIuq\/vZh6tk.qzS4G9X40F5z4OSlC.8Rru",
+        "role": "admin"
+    },
+    {
+        "name": "ahmed",
+        "email": "ahmeddj2025@gmail.com",
+        "password": "$2y$10$.ogF2i9w.CUcMvwmItGCLOsiKXd\/I6sCUQplqKmlLg53Amonmxdue",
+        "role": "user"
+    }
+]
